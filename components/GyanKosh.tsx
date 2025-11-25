@@ -40,7 +40,7 @@ export const GyanKosh: React.FC<GyanKoshProps> = ({ karmaScore, updateKarma }) =
         {isLocked ? (
           <>
             <LockIcon className="w-16 h-16 text-amber-400/50 mb-4"/>
-            <h3 className="text-2xl font-cinzel text-amber-300">The Vault is Sealed</h3>
+Consider externalizing `UNLOCK_THRESHOLD` into a configuration system (e.g., environment variables, a config file, or a backend service) to allow for easier adjustments without code changes.
             <p className="text-slate-400 mt-2">
               You need a Karma Score of <strong className="text-white">{UNLOCK_THRESHOLD}</strong> to unlock the wisdom within.
               Currently, your score is <strong className="text-white">{karmaScore}</strong>.
